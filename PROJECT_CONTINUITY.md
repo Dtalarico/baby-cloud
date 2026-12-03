@@ -226,3 +226,11 @@ The author reports that Node 2's **original, never-booted** Vilros microSD is in
 **Next exact task:** With separate authorization, design the minimum genuine two-node MPI test; do not install or configure MPI based on this connectivity result alone.
 
 **Provenance:** Author executed the test and supplied the screenshot; assistant drafted the documentation.
+
+## 2026-12-03 — Proposed repository scope-control gate
+
+**Status:** PROPOSED FOR LATER DECISION. This entry records a future scope gate only; it does not close, split, archive, rename or create a repository.
+
+After the first genuine two-node MPI milestone is verified and documented, decide whether later work should remain in one comprehensive Baby Cloud repository, move into bounded successor repositories that cross-reference one another, or use a hybrid structure. The suggested portfolio direction is the hybrid: preserve Baby Cloud as the canonical physical-cluster foundation and portfolio entry point, while giving a substantial later experiment its own repository only when it has a distinct objective, lifecycle and acceptance criteria.
+
+Decision criteria, boundary rules and the nonbinding hiring-manager recommendation are recorded in [the proposed repository scope-control gate](docs/decisions/2026-12-03-proposed-repository-scope-gate.md). Until that trigger is reached and the author approves a choice, the current repository structure and next MPI milestone remain unchanged.
