@@ -234,3 +234,21 @@ The author reports that Node 2's **original, never-booted** Vilros microSD is in
 After the first genuine two-node MPI milestone is verified and documented, decide whether later work should remain in one comprehensive Baby Cloud repository, move into bounded successor repositories that cross-reference one another, or use a hybrid structure. The suggested portfolio direction is the hybrid: preserve Baby Cloud as the canonical physical-cluster foundation and portfolio entry point, while giving a substantial later experiment its own repository only when it has a distinct objective, lifecycle and acceptance criteria.
 
 Decision criteria, boundary rules and the nonbinding hiring-manager recommendation are recorded in [the proposed repository scope-control gate](docs/decisions/2026-12-03-proposed-repository-scope-gate.md). Until that trigger is reached and the author approves a choice, the current repository structure and next MPI milestone remain unchanged.
+
+---
+
+## 2026-12-27 — External research capture: Nextcloud and data resilience
+
+**Objective:** Preserve the author-selected XDA article and its reader-reported caveats in the parent repository, following the established reference-register precedent in the derivative Baby Cloud Pocket project.
+
+**Starting documented state:** The last recorded physical-node verification is the one-direction SSH test on 2026-11-22. MPI and proven backup restoration remain open. The parent repository had no dedicated external-reference register.
+
+**Approval and scope:** The author authorized this documentation-only capture on 2026-12-27. He explicitly requested relevant-file reading rather than a full archival read to conserve bandwidth. The nontruncated tracked-tree inventory at commit `12ef3a874fb42b07192c82b1f8a444245d976c94` was inspected. Complete targeted reading covered README, this continuity file, documentation policy, operational start, architecture, portfolio readiness, services placeholder, the 2026-12-03 scope decision and the latest 2026-11-22 engineering journal. The Baby Cloud Pocket reference register was also read as a format precedent. Unrelated archival files were intentionally not read; no complete-archive claim is made.
+
+**Documentation change:** Add [Research References](docs/REFERENCES.md) with REF-001 and a README navigation link. Article and reader comments are external reported observations, not reproduced system evidence. No hardware, services, backup, configuration, or diagram changes are appropriate to this capture.
+
+**Risks and verification boundary:** The reference raises deletion propagation, availability, independent backup and actual restoration concerns. These are candidates for future controlled evaluation under [BC-P4](docs/portfolio-readiness.md#bc-p4--backup-restore-and-fault-recovery), not verified results or an approved storage architecture. No new physical-node test was performed.
+
+**Next exact engineering task:** Unchanged: with separate authorization, design the minimum genuine two-node MPI computation. The research entry does not advance or redefine that milestone.
+
+**Provenance:** Author selected the article and approved repository capture; assistant drafted and applied the documentation changes.

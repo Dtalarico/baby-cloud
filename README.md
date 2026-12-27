@@ -69,6 +69,7 @@ These are evidence goals, **not promises of hiring** or prerequisites for comple
 | Network and hardware purchasing records | [Network topology notes](docs/network-topology.md) and [procurement](docs/procurement/) |
 | Diagrams and their proposed/verified labels | [Diagram index](diagrams/README.MD) |
 | Standards for documentation and evidence | [Documentation policy](docs/documentation-policy.md) |
+| External research and its limitations | [Research References](docs/REFERENCES.md) |
 | Measurable portfolio gaps and acceptance criteria | [Portfolio roadmap](docs/portfolio-readiness.md) |
 | Entire previous README, preserved verbatim | [README historical archive](README-HISTORY.md) |
 
